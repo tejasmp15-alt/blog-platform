@@ -1,0 +1,16 @@
+body{
+    font-family: Arial;
+    padding:20px;
+}
+
+input,textarea{
+    width:100%;
+    margin:10px 0;
+    padding:10px;
+}
+
+.post{
+    border:1px solid #ccc;
+    padding:10px;
+    margin:10px 0;
+}
